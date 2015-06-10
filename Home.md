@@ -8,6 +8,7 @@ Note:
        popmetal-ubuntu-kernel-3.14: for linux system.
  
 Build:
+
     export CROSS_COMPILE=/path/to/your/toolchain/...
 
     make rockchip_defconfig
@@ -16,9 +17,9 @@ Build:
 
     then will generate resource.img and kernel.img.
 
-resource.img: contains rockboad.dtb.
+    resource.img: contains rockboad.dtb.
 
-kernel.img: kernel Image
+    kernel.img: kernel Image
 
 or you can also do like that:
 
