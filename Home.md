@@ -2,23 +2,34 @@ Welcome to the popmetal-kernel-3.14 wiki!
 
 Note:
     there are three branch:
+
        popmetal-android-kernel-3.14: experimental support android.
+
        popmetal-ubuntu-kernel-3.14: for linux system.
  
 Build:
     export CROSS_COMPILE=/path/to/your/toolchain/...
+
     make rockchip_defconfig
+
     make rockboard.img
 
     then will generate resource.img and kernel.img.
 
 resource.img: contains rockboad.dtb.
+
 kernel.img: kernel Image
 
 or you can also do like that:
+
     export CROSS_COMPILE=/path/to/your/toolchain/...
+
     make zImage
+
     make rockchip_defconfig
+
     make rockboard.dtb
+
     cat arch/arm/boot/zImage arch/arm/boot/dts/rk3288-popmetal.dtb > arch/arm/boot/kernel
+
     ./mkkrnlimg arch/arm/boot/kernel kernel.img
