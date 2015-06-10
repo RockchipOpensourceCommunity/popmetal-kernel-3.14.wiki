@@ -1,7 +1,7 @@
 Welcome to the popmetal-kernel-3.14 wiki!
 
 Note:
-    there are three branch:
+    there are two branch:
 
        popmetal-android-kernel-3.14: experimental support android.
 
