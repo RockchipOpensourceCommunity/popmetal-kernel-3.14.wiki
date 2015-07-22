@@ -5,7 +5,9 @@ Note:
 
        popmetal-android-kernel-3.14: experimental support android.
 
-       popmetal-ubuntu-kernel-3.14: for linux system.
+       popmetal-ubuntu-kernel-3.14: old version for linux system, will be deprecated
+
+       popmetal-ubuntu: new version for linux system.
  
 Build:
 
@@ -13,7 +15,8 @@ Build:
 
     make rockchip_defconfig
 
-    make rockboard.img
+    //make rockboard.img(old version)
+    make rk3288-popmetal.img
 
     then will generate resource.img and kernel.img.
 
@@ -29,7 +32,8 @@ or you can also do like that:
 
     make rockchip_defconfig
 
-    make rockboard.dtb
+    //make rockboard.img(old version)
+    make rk3288-popmetal.img
 
     cat arch/arm/boot/zImage arch/arm/boot/dts/rk3288-popmetal.dtb > arch/arm/boot/kernel
 
