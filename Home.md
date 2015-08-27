@@ -28,9 +28,9 @@ or you can also do like that:
 
     export CROSS_COMPILE=/path/to/your/toolchain/...
 
-    make zImage
-
     make rockchip_defconfig
+
+    make zImage
 
     make rk3288-popmetal.dtb
 
