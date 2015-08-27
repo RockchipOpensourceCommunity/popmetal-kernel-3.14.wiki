@@ -32,8 +32,7 @@ or you can also do like that:
 
     make rockchip_defconfig
 
-    //make rockboard.img(old version)
-    make rk3288-popmetal.img
+    make rk3288-popmetal.dtb
 
     cat arch/arm/boot/zImage arch/arm/boot/dts/rk3288-popmetal.dtb > arch/arm/boot/kernel
 
