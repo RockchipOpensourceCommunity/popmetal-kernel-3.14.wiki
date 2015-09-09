@@ -8,6 +8,10 @@ Note:
        popmetal-ubuntu-kernel-3.14: old version for linux system, will be deprecated
 
        popmetal-ubuntu: new version for linux system.
+
+       popmetal-ubuntu-video: temp branch for vpu video demo
+
+               Tested video with: https://github.com/opensourcechipspark/rk_ffmpeg_linux.git
  
 Build:
 
